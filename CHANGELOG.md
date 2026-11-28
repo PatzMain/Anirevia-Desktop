@@ -1,0 +1,55 @@
+# Patch Notes
+
+All updates and improvements for **Anirevia Desktop** are listed below.
+
+---
+
+## [0.1.4] - 2026-11-28
+
+### Improvements & Fixes
+- **Cleaner Watch Page:** Moved the bookmark button to a simple bookmark icon in the top-right corner of the anime info section.
+- **Better Long Title Handling:** Fixed spacing on the watch page and prevented long episode titles from stretching cards in **Continue Watching**, **My Lists**, **Downloads**, **Episodes**, and **Search**.
+- **Cleaner Episode Titles:** Fixed broken apostrophes and extra release text that sometimes appeared in episode titles.
+- **Refreshed Home Banner:** Updated the Home spotlight badges and slide indicators to a sharper, cleaner look.
+- **Simpler Download Folder Setting:** Cleaned up the Download Folder option in Settings into a neat single row with a **Choose Folder** button.
+
+---
+
+## [0.1.3] - 2026-11-28
+
+### New Features
+- **My Lists:** Added **My Lists** to the top bar so you can bookmark anime to your Watchlist and browse your Watch History — no account required.
+- **Upcoming Episode Countdowns:** Currently airing anime now show a live countdown and local release time for the next episode inside the description area.
+- **Choose Download Quality:** You can now pick `Auto`, `1080p`, `720p`, or `480p` right inside the **Download Episodes** window.
+- **Easy Folder Picker:** Pick your download folder using the standard Windows folder window instead of typing a folder path.
+
+### Improvements
+- Simplified **Settings** by removing unnecessary source options (handled automatically in the background).
+- Removed individual download icons from the Episodes list so downloading stays clean and organized in the **Download Episodes** window.
+
+---
+
+## [0.1.2] - 2026-11-28
+
+### New Features
+- **Download Episodes Window:** Added a dedicated screen where you can pick single or multiple episodes to download at once (`Current EP`, `Select All`, `Clear`, and `SUB / DUB`).
+- **Smarter Automatic Server Selection:** Always chooses the fastest, best-quality server automatically in the background.
+
+### Improvements
+- Redesigned the area below the video player with a cleaner layout, full-width anime title, episode button, and simpler `Server 1 (SUB)` / `Server 1 (DUB)` labels.
+
+---
+
+## [0.1.1] - 2026-11-27
+
+### Fixes & Polish
+- **Video Player Fix:** Fixed a bug where clicking player controls (like Mute, Volume, or Speed) could accidentally restart the video from the beginning.
+- **Seek Icons:** Replaced `-10s` and `+10s` text buttons with clean rewind/forward icons.
+
+---
+
+## [0.1.0] - 2026-11-27
+
+### First Release
+- Launched **Anirevia Desktop** for Windows.
+- Includes Home spotlight & discovery shelves, Search, custom video player with subtitles and Skip Intro/Outro, Continue Watching, and reliable offline episode downloads.
