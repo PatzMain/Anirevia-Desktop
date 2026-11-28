@@ -4,6 +4,15 @@ All updates and improvements for **Anirevia Desktop** are listed below.
 
 ---
 
+## [0.1.5] - 2026-11-28
+
+### New Features
+- **Subtitle Text Size:** Choose between **Small (85%)**, **Normal (100%)**, **Large (125%)**, and **Extra Large (150%)** subtitles.
+- **Subtitle Themes:** Pick from **Classic** (white text with black outline), **Cinema Box** (white text on a dark backdrop), or **High Contrast** (yellow text with black outline).
+- **Live Subtitle Preview:** Preview your text size and theme right inside the video player (**CC → Caption Style**) or in **Settings → Captions**. Changes apply immediately without interrupting playback and are saved automatically.
+
+---
+
 ## [0.1.4] - 2026-11-28
 
 ### Improvements & Fixes
