@@ -4,17 +4,6 @@ All updates and improvements for **Anirevia Desktop** are listed below.
 
 ---
 
-## [0.1.6] - 2026-12-01
-
-### New Features
-- **Subtitle Font Styles:** Pick from **Default** (Manrope), **Anime** (Trebuchet), **Serif** (Georgia), **Mono** (Consolas), **Casual**, and **Small Caps** right inside **CC → Caption Style** or **Settings → Captions**.
-- **More Subtitle Sizes & Themes in Settings:** Added extra text sizes (**Tiny 75%**, **Medium 112%**, **Huge 175%**, **Giant 200%**) and extra themes (**Clean Shadow**, **Soft Glass**, **Cyber Cyan**, **Sakura**, and **Light Box**) in **Settings → Captions**, while keeping the in-player CC popup fast and uncluttered.
-
-### Bug Fixes
-- **No More Video Restarts on Caption Changes:** Fixed a bug where changing subtitle size, font style, or theme while watching would reload the stream and restart the video from `0:00`.
-
----
-
 ## [0.1.5] - 2026-11-28
 
 ### New Features
