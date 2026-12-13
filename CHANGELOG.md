@@ -4,6 +4,18 @@ All updates and improvements for **Anirevia Desktop** are listed below.
 
 ---
 
+## [0.1.6] - 2026-12-13
+
+### New Features
+- **New Anikoto Source (`anikoto.tv`):** Added **Anikoto** to the streaming server list with wide **SUB** and **DUB** coverage across MegaPlay and VidTube mirrors, AES-256-CBC stream decryption, WebVTT subtitles, automatic intro/outro skip timestamps, MAL-ID fallback matching, and disguised HLS segment header sanitization.
+- **Subtitle Font Styles:** Pick from **Default** (Manrope), **Anime** (Trebuchet), **Serif** (Georgia), **Mono** (Consolas), **Casual**, and **Small Caps** right inside **CC → Caption Style** or **Settings → Captions**.
+- **More Subtitle Sizes & Themes in Settings:** Added extra text sizes (**Tiny 75%**, **Medium 112%**, **Huge 175%**, **Giant 200%**) and extra themes (**Clean Shadow**, **Soft Glass**, **Cyber Cyan**, **Sakura**, and **Light Box**) in **Settings → Captions**, while keeping the in-player CC popup fast and uncluttered.
+
+### Bug Fixes
+- **Fixed Live Subtitle Styling:** Replaced native WebView2 `::cue` subtitle rendering with a custom WebVTT/SRT/ASS caption overlay so changing **Font Style**, **Text Size**, and **Theme** now applies immediately on active video subtitles in both windowed and fullscreen playback without restarting the video.
+
+---
+
 ## [0.1.5] - 2026-11-28
 
 ### New Features
