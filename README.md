@@ -11,10 +11,10 @@ Watch and download anime on Windows — fast, lightweight, and completely free o
 
 Get the latest Windows installer from the [**Releases**](https://github.com/PatzMain/Anirevia-Desktop/releases/latest) page:
 
-- **Windows Installer:** [`Anirevia_0.1.6_x64-setup.exe`](https://github.com/PatzMain/Anirevia-Desktop/releases/latest) (~4.5 MB)
+- **Windows Installer:** [`Anirevia_0.1.7_x64-setup.exe`](https://github.com/PatzMain/Anirevia-Desktop/releases/latest) (~4.5 MB)
 
 ### How to Install
-1. Download **`Anirevia_0.1.6_x64-setup.exe`** from the link above.
+1. Download **`Anirevia_0.1.7_x64-setup.exe`** from the link above.
 2. Double-click the file to install Anirevia on your PC.
 3. If Windows shows a blue "Windows protected your PC" pop-up, click **More info** → **Run anyway**. *(This appears because Anirevia is an independent app without a paid Microsoft certificate.)*
 

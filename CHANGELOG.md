@@ -4,6 +4,19 @@ All updates and improvements for **Anirevia Desktop** are listed below.
 
 ---
 
+## [0.1.7] - 2026-12-14
+
+### New Features
+- **New KickAssAnime Source (`kaa.lt`):** Added **KickAssAnime** to the server list with independent 1080p HLS streaming, full **SUB** and **DUB** coverage (including newer releases like *Solo Leveling Season 2* and *Overgeared*), and multi-language WebVTT captions.
+- **New Direct MegaPlay Source (`megaplay.buzz`):** Added **MegaPlay** with direct MAL-ID resolution across four redundant HLS mirrors, **SUB** and **DUB** support, WebVTT subtitles, and intro/outro skip timestamps — completely independent of Anikoto scraping.
+
+### Bug Fixes & Improvements
+- **Fixed Anikoto Playback Fallback:** Updated Anikoto mirror extraction to fall back cleanly to `/stream/getSourcesNew` when legacy `/stream/getSources` endpoints return errors.
+- **Fixed Multi-Audio HLS DUB/SUB Selection:** Updated the local HLS manifest proxy to enforce English audio on **DUB** streams and Japanese audio on **SUB** streams when servers flag Japanese as the default audio track.
+- **Expanded Subtitle Language Detection:** Added ISO-639-2 three-letter subtitle code support (`spa`, `fre`, `ger`, `por`, `ita`, `ara`, `jpn`) so international caption tracks label accurately.
+
+---
+
 ## [0.1.6] - 2026-12-13
 
 ### New Features
